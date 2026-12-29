@@ -1,0 +1,1 @@
+# hardcoaded-resources-with-windows-vm
